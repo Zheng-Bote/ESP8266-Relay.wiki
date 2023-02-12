@@ -12,6 +12,7 @@ Welcome to the ESP8266-Relay wiki!
 - the **2nd path** - I call it **b-path** or **white-path** (white power cable) manages not so often used electrics like Chromecast Ultra, Android Movie Box, Raspberry HiFiBerry with USB-Drive (streaming Multi-Rooming MP3 Audio), DVD-Player, ...
 
 <img src="vhttps://github.com/Zheng-Bote/ESP8266-Relay/blob/master/Images/install_01.jpg" alt="" />
+<img src="vhttps://github.com/Zheng-Bote/ESP8266-Relay/blob/master/Images/install_01.jpg" alt="" />
 <img src="https://github.com/Zheng-Bote/ESP8266-Relay/blob/master/Images/install_2.jpg" alt="" />
 <img src="https://github.com/Zheng-Bote/ESP8266-Relay/blob/master/Images/install_3.jpg" alt="" />
 
